@@ -1,16 +1,36 @@
-# React + Vite
+📊 Admin Dashboard (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Admin Dashboard built using React, Material UI, React Query, and REST API integration.
+It includes user listing, search, pagination, and modal user details view.
 
-Currently, two official plugins are available:
+🚀 Features
+📋 User list table (API data)
+🔍 Search users
+📄 Pagination support
+👤 User details modal view
+⚡ Fast data fetching with React Query
+🎨 Clean Material UI design
+📱 Responsive UI (mobile friendly)
+⏳ Loading & error handling UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🛠️ Tech Stack
+React JS
+Material UI (MUI)
+React Query (@tanstack/react-query)
+Axios
+JavaScript (ES6+)
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Installation & Setup
+1. Clone repository
+git clone https://github.com/your-username/admin-dashboard.git
+2. Install dependencies
+npm install
+   npm install axios react-router-dom
+   npm install @tanstack/react-query
+   npm create vite@latest
+   npm install @mui/material @emotion/react @emotion/styled
+   npm install @mui/icons-material
+   npm install react-icons
+   npm run dev
+   
+npm run dev
